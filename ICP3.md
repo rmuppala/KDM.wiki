@@ -17,6 +17,6 @@ From each line split the line for space get each word.  If word exist in wordnet
 
 ![](https://github.com/rmuppala/KDM/blob/master/ICP3/2.JPG)
 
-Print synonyms of each word with comma delimited
+Print synonyms of each word with word ":" all the synonyms comma delimited
 
 ![](https://github.com/rmuppala/KDM/blob/master/ICP3/3.JPG)
