@@ -20,3 +20,13 @@ From each line split the line for space get each word.  If word exist in wordnet
 Print synonyms of each word with word ":" all the synonyms comma delimited
 
 ![](https://github.com/rmuppala/KDM/blob/master/ICP3/3.JPG)
+
+Get sysnonums function getting the word synonum as first part of speech and get only 10 synonyms
+
+![](https://github.com/rmuppala/KDM/blob/master/ICP3/4.JPG)
+
+
+Final results synonums for all the words in the abstract 
+
+![](https://github.com/rmuppala/KDM/blob/master/ICP3/ICP3.JPG)
+
