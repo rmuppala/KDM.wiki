@@ -11,3 +11,6 @@ Name: Trinada Rajeswari Muppala, Class Id: 7
 Read Abstart for hay fever treatment
 
 ![](https://github.com/rmuppala/KDM/blob/master/ICP3/1.JPG)
+
+From each line get each word.  If word exist in wordnet then get the synonyms of the word for the first part of speech if not return null for the synonyms
+![](https://github.com/rmuppala/KDM/blob/master/ICP3/2.JPG)
