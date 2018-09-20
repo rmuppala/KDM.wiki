@@ -19,6 +19,8 @@ Name: Trinada Rajeswari Muppala, Class Id: 7
 # Find out total number of medical words and list of medical words
 ![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/bp-count.JPG)
 
+#Get NER Tags 
+![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/ner.JPG)
 
 # Get total number of Noun 
 ![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/noun1.JPG)
