@@ -25,11 +25,11 @@ Name: Trinada Rajeswari Muppala, Class Id: 7
 
 
 # Find out noun count
-![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/noun_count.JPG)
+![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/nounccount.JPG)
 
 # Find out verbs
 ![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/verbs.JPG)
 
 # Find out triplets
-![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/triplets.JPG)
+![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/tripets.JPG)
 
