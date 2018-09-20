@@ -1,4 +1,4 @@
-## [Link to source code](https://github.com/rmuppala/KDM/wiki/Lab1/src)
+## [Link to source code](https://github.com/rmuppala/KDM/tree/master/Lab1)
 
 ## Author 
 
@@ -11,4 +11,10 @@ Name: Trinada Rajeswari Muppala, Class Id: 7
 
 # Find out word exist in the wordnet, find out total number of word in wordnet
 ![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/wordnet.JPG)
+
+
+# Extract all the words exist in bioportal
+![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/wordnet.JPG)
+
+# Find out total number of medical words and list of medical words
 
