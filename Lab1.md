@@ -1,4 +1,4 @@
-## [Link to source code](https://github.com/rmuppala/KDM/wiki/Lab1)
+## [Link to source code](https://github.com/rmuppala/KDM/wiki/Lab1/src)
 
 ## Author 
 
