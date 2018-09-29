@@ -5,4 +5,7 @@
 
 #Objective:  Find out total number of words in the document , total number of words in wordnet, total number of each POS
 
-![](https://github.com/rmuppala/KDM/blob/master/Lab1/images/wc_wf.JPG)
+
+#Function to do lemmatization and POS from coreNLP. Create List with both lemmatized word and POS
+
+![](https://github.com/rmuppala/KDM/blob/master/Lab2/Documentation/1_2.JPG)
