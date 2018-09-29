@@ -8,4 +8,12 @@
 
 #Function to do lemmatization and POS from coreNLP. Create List with both lemmatized word and POS
 
+![](https://github.com/rmuppala/KDM/blob/master/Lab2/Documentation/1_2.JPG
+
+#Code to read all the abstracts from the folder, lemmatize each word, get POS, check if word exist in Word2Net and find out corresponding word count
+
+![](https://github.com/rmuppala/KDM/blob/master/Lab2/Documentation/wordnetOut.JPG)
+
+#Word count for the words exist in wordnet, if word not exist then word count is zero
+
 ![](https://github.com/rmuppala/KDM/blob/master/Lab2/Documentation/1_2.JPG)
