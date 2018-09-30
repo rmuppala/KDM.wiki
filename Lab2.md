@@ -3,7 +3,7 @@
 ## Name : Trinadha Rajeswari Muppala, Class Id: 7
 
 
-# Objective:  Find out total number of words in the document , total number of words in wordnet, total number of each POS
+Objective:  Find out total number of words in the document , total number of words in wordnet, total number of each POS
 
 
 # Function to do lemmatization and POS from coreNLP. Create List with both lemmatized word and POS
