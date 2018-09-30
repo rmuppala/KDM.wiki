@@ -43,9 +43,6 @@ Top TF_IDF words synonyms using word2vec
 
 3. Medical word statics , find synonyms for top TF IDF medical words
 
-![](https://github.com/rmuppala/KDM/blob/master/Lab2/Documentation/2_2out.JPG)
-
-
 Get medical words from Bio portal 
 
 ![](https://github.com/rmuppala/KDM/blob/master/Lab2/Documentation/3_0.JPG)
