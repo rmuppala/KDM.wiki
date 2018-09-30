@@ -19,7 +19,9 @@ Word count for the words exist in wordnet, if word not exist then word count is 
 ![](https://github.com/rmuppala/KDM/blob/master/Lab2/Documentation/wordnetOut.JPG)
 
 Pos count output
+
 ![](https://github.com/rmuppala/KDM/blob/master/Lab2/Documentation/posout.JPG)
 
 word count output
+
 ![](https://github.com/rmuppala/KDM/blob/master/Lab2/Documentation/wordcount.JPG)
