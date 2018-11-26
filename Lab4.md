@@ -214,7 +214,7 @@ PART II : Characterize the triplets based on the following Rules
 
 a.	Inverse Of
 
- ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/inverse.jpg)
+ ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/inverse1.JPG)
 
   ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/inverse1.jpg)
 
