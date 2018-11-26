@@ -1,6 +1,8 @@
 Name: Trinadha Muppala
 Class Id: 7
 
+## [Link to source code](https://github.com/rmuppala/KDM/tree/master/Lab4)
+
 1.	Determine the domain and scope of the ontology.
 
 Domain of the ontology is What are the causes of the Parkinson’s Disease
@@ -8,8 +10,6 @@ Scope of this ontology will help in finding following like what are the treatmen
 
 ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/ont1.png)
  
-
-
 What can protect Dopaminergic cells?
 Dopaminergic cell groups are collections of neurons in the central nervous system.
 specific mitochondrial NCX inhibitors,protect,dopaminergic cells
@@ -26,11 +26,12 @@ PD patients,treated with,L-DOPA
 Existing ontology http://bioportal.bioontology.org/ontologies/PDON used for reference
 From the referenced ontology:
 
+![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/ont2.png)
  
 
 In the ontology I have built explains there are some experiments and some of the increased, removed, decreased chemicals, this information will help to identify more details of what kind of medicine got side effects
 
- 
+ ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/ont3.png)
 
 Details from the ontology:
 
