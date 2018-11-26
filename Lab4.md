@@ -69,12 +69,16 @@ Disease,MentalDiseases
     Classes: 
 
 Disease
+
 Chemical
+
 Mutation
+
 Gene
 
 
 All the medical words associated with the above class are subclasses:
+
 Chemical,Superoxide
 Disease,VisualHallucinations
 Disease,MentalDiseases
