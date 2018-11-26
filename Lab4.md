@@ -256,7 +256,9 @@ neurodegenerative disorder caused by dopamine production,is,Parkinson 's disease
 c.	Transitive Property
 
  
+ ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/transtive1.JPG)
 
+  ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/transtive.JPG)
  
 
 
@@ -278,7 +280,9 @@ neurodegenerative disorder caused by dopamine production,is,disease characterize
 
 d.	Property Chain Axiom
 
- 
+  ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/propertychain1.JPG)
+
+  ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/propertychain.JPG)
 
  
 
@@ -294,7 +298,9 @@ gait impairment,observed in ,Chinese population
 e.	Irreflexive Property
 
  
+ ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/irreflexive1.JPG)
 
+  ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/irreflexive.JPG)
  
 
 nicotine-induced tremor,is_In,mice
