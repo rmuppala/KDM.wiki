@@ -216,7 +216,7 @@ a.	Inverse Of
 
  ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/inverse1.JPG)
 
-  ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/inverse1.jpg)
+  ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/inverse.JPG)
 
 diseases,disease_'s,Parkinson INVERSE TO Parkinson,has,diseases
 patients,is_With,other disorders INVERSE TO other disorders,much_Smaller_Number_Of,patients
@@ -229,7 +229,9 @@ other disorders,smaller_Number_Of,patients INVERSE TO patients,is_With,other dis
 
 b.	Symmetric Property
 
+ ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/symmetry1.JPG)
 
+  ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/symmetry.JPG)
  
 
 
