@@ -214,9 +214,9 @@ PART II : Characterize the triplets based on the following Rules
 
 a.	Inverse Of
 
- 
+ ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/inverse.jpg)
 
- 
+  ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/inverse1.jpg)
 
 diseases,disease_'s,Parkinson INVERSE TO Parkinson,has,diseases
 patients,is_With,other disorders INVERSE TO other disorders,much_Smaller_Number_Of,patients
