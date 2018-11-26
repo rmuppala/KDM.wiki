@@ -316,9 +316,9 @@ nicotine-induced tremor,is_In,nicotine-induced tremor
 
 
           
-PART III : Record unique featuzres noted from your ontology 
+PART III : Record unique features noted from your ontology 
 
- 
+ ![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documents/ont4.png)
 
 Observed HIP2 got some facts related to Parkinson’s Disease ,pulled all the triplets contains HIP2 as predicate. 
 Studies has been done on HIP2 for PD and observed HIP2 insufficiency factor for PD
