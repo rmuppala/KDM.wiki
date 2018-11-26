@@ -6,7 +6,7 @@ Class Id: 7
 Domain of the ontology is What are the causes of the Parkinson’s Disease
 Scope of this ontology will help in finding following like what are the treatments for PD, what helps to protect brain cells 
 
-![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documentation/ont`.JPG)
+![](https://github.com/rmuppala/KDM/blob/master/Lab4/Documentation/ont1.JPG)
  
 
 
